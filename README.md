@@ -1,6 +1,24 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Glass QR | Premium QR Code Generator
 
-## Getting Started
+**Glass QR** is a modern, single-page web application designed to generate beautiful, highly customizable QR codes with a premium aesthetic. Built with a "dark-mode first" glassmorphism UI, it provides a seamless and visually stunning user experience.
+
+## ✨ Key Features
+
+- **Real-Time Generation:** Your QR code instantly updates as you type or tweak settings.
+- **Advanced Color Customization:** Pick tailored foreground and background colors to match any branding.
+- **Center Logo Integration:** Upload local SVG, PNG, or JPG files to embed directly into the QR code. The app automatically ensures high error-correction levels and applies a "quiet zone" around the logo for flawless camera scanning.
+- **Glassmorphism Aesthetic:** A sleek interface featuring frosted glass cards, dynamic background gradients, and ultra-smooth micro-animations courtesy of Framer Motion.
+- **High-Res Export:** Click "Download" to export the final piece as a crisp, production-quality PNG perfect for print or digital distribution.
+
+## 🛠 Tech Stack
+
+- **Framework:** [Next.js (App Router)](https://nextjs.org/)
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
+- **Icons:** [Lucide React](https://lucide.dev/)
+- **Core Engine:** [qrcode.react](https://www.npmjs.com/package/qrcode.react)
+
+## 🚀 Getting Started
 
 First, run the development server:
 
@@ -15,22 +33,3 @@ bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
